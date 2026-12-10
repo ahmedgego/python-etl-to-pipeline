@@ -1,0 +1,524 @@
+order_id,order_date,customer,city,product,quantity,unit_price
+1001,2026-01-07,Laila,Cairo,Headset,2,900
+1002,2026-01-27,Tarek,Alexandria,Keyboard,5,450
+1003,2026-04-19,Ahmed,Cairo,Keyboard,2,450
+1004,2026-06-04,Ahmed,Giza,Keyboard,5,450
+1005,2026-04-25,Dina,Cairo,Mouse,1,250
+1006,2026-02-10,Laila,Giza,USB Hub,3,350
+1007,2026-03-28,Mona,Cairo,Keyboard,1,450
+1008,2026-03-30,Dina,Cairo,Mouse,,250
+1009,2026-05-18,Mona,Tanta,USB Hub,4,350
+1010,2026-03-17,Tarek,Giza,Keyboard,3,450
+1011,2026-06-30,Mona,Cairo,Headset,2,900
+1012,2026-01-21,Sara,Mansoura,USB Hub,4,350
+1013,2026-06-12,Nour,Cairo,Mouse,3,250
+1014,2026-03-10,Laila,Tanta,Keyboard,1,450
+1015,2026-02-13,Hany,Alexandria,Headset,2,900
+1016,2026-03-11,Tarek,Alexandria,Mouse,2,250
+1017,2026-01-15,Sara,Mansoura,Headset,3,900
+1018,2026-01-17,Sara,Mansoura,Mouse,5,250
+1019,2026-03-22,Sara,Alexandria,Webcam,4,"1,200"
+1020,2026-06-14,Salma,Cairo,Webcam,2,"1,200"
+1021,2026-05-24,Hany,Cairo,Keyboard,5,450
+1022,2026-05-30,Youssef,Cairo,Mouse,2,250
+1033,2026-03-03,Dina,Tanta,Keyboard,1,450
+1023,2026-01-24,Ahmed,Mansoura,Mouse,2,250
+1024,2026-06-24,Youssef,Giza,Headset,4,900
+1025,2026-04-30,Hany,Cairo,Mouse,5,250
+1026,2026-01-03,Tarek,Alexandria,Webcam,5,"1,200"
+1027,2026-06-14,Nour,Cairo,USB Hub,4,350
+1028,2026-01-01,Laila,Mansoura,Keyboard,3,450
+1029,2026-02-15,Hany,Mansoura,Monitor,3,"4,800"
+1030,2026-05-10,Dina,Cairo,USB Hub,3,350
+1113,2026-03-01,Youssef,Alexandria,Keyboard,2,450
+1031,2026-05-19,Hany,Mansoura,USB Hub,5,350
+1032,2026-01-05,Mona,Tanta,Mouse,3,250
+1033,2026-03-03,Dina,Tanta,Keyboard,1,450
+1034,2026-01-18,Hany,Alexandria,USB Hub,,350
+1035,2026-05-21,Karim,Cairo,Headset,5,900
+1036,2026-02-24,Hany,Alexandria,Mouse,2,250
+1037,2026-04-13,Tarek,alexandria,USB Hub,4,350
+1038,2026-04-26,Mona,Cairo,Webcam,1,"1,200"
+1039,2026-05-31,Hany,Cairo,Mouse,2,250
+1040,2026-06-11,Ahmed,Cairo,Keyboard,1,450
+1041,2026-01-19,Hany,Cairo,Webcam,4,"1,200"
+1042,2026-02-03,Laila,Tanta,Keyboard,5,450
+1043,2026-03-04,Salma,Mansoura,Headset,2,900
+1044,2026-06-18,Youssef,Cairo,Keyboard,4,450
+1045,2026-01-14,Tarek,Alexandria,Mouse,1,250
+1046,2026-03-28,Mona,Cairo,Keyboard,2,450
+1300,2026-04-26,Ahmed,Cairo,Mouse,3,250
+1047,2026-02-05,Youssef,Cairo,Mouse,4,250
+1048,2026-01-20,Salma,Mansoura,Keyboard,5,450
+1049,2026-06-16,Hany,Mansoura,Keyboard,1,450
+1050,2026-03-02,Karim,Giza,Webcam,4,1200
+1051,2026-04-13,Ahmed,Cairo,Keyboard,1,450
+1052,2026-03-09,Salma,Cairo,Monitor,5,4800
+1053,2026-05-05,Karim,Cairo,Headset,2,900
+1054,2026-05-29,Laila,Giza,Monitor,3,4800
+1055,2026-05-30,Salma,Giza,Keyboard,5,450
+1056,2026-05-11,Mona,Mansoura,Keyboard,1,450
+1057,2026-06-22,Sara,Giza,Headset,5,900
+1058,2026-06-02,Ahmed,Giza,Keyboard,4,450
+1059,2026-05-25,Hany,Cairo,Headset,3,900
+1060,2026-03-22,Sara,Cairo,Keyboard,2,450
+1398,2026-05-28,Laila,Cairo,USB Hub,2,350
+1061,2026-03-18,Salma,Cairo,Headset,1,900
+1062,2026-06-09,Dina,Tanta,Keyboard,1,450
+1063,2026-05-10,Omar,Cairo,Mouse,3,250
+1064,2026-03-04,Nour,Cairo,Webcam,4,1200
+1065,2026-06-30,Omar,Giza,USB Hub,5,350
+1066,2026-05-22,Omar,TANTA,Keyboard,1,450
+1067,2026-02-04,Omar,Cairo,Webcam,1,1200
+1068,2026-02-09,Omar,Cairo,USB Hub,2,350
+1069,2026-02-22,Tarek,Alexandria  ,USB Hub,3,350
+1070,2026-03-06,Ahmed,cairo,Mouse,4,250
+1071,2026-01-12,Ahmed,Cairo,USB Hub,2,350
+1308,2026-01-14,Tarek,Alexandria,Headset,1,900
+1072,2026-03-09,Karim,Alexandria,Headset,5,900
+1283,2026-01-02,Salma,Alexandria,Mouse,2,250
+1073,2026-05-24,Ahmed,,USB Hub,2,350
+1074,2026-04-05,Dina,Giza,Mouse,4,250
+1075,2026-03-20,Nour,Mansoura,Keyboard,1,450
+1076,2026-02-23,Tarek,Cairo,Webcam,-1,1200
+1077,2026-05-24,Youssef,Tanta,Mouse,2,250
+1078,2026-03-02,Karim,Tanta,Webcam,2,1200
+1079,2026-01-07,Karim,Alexandria,Webcam,3,1200
+1080,2026-04-16,Tarek,Mansoura,USB Hub,,350
+1081,2026-06-29,Mona,Cairo,Mouse,1,250
+1082,2026-02-26,Sara,Mansoura,Webcam,4,1200
+1301,2026-01-24,Dina,Giza,Keyboard,4,450
+1083,2026-02-28,Sara,Cairo,Mouse,2,250
+1084,2026-03-13,Mona,Tanta,Mouse,3,250
+1085,2026-05-11,Youssef,Alexandria,Mouse,5,250
+1086,2026-01-08,Mona,Mansoura,Mouse,3,250
+1087,2026-03-09,Ahmed,Cairo,Keyboard,4,450
+1088,2026-03-22,Youssef,Giza,Mouse,5,250
+1089,2026-05-28,Sara,Cairo,Keyboard,4,450
+1090,2026-05-18,Tarek,Alexandria,Keyboard,2,450
+1091,2026-01-18,Tarek,Tanta,Mouse,5,250
+1092,2026-02-01,Laila,Mansoura,Mouse,5,250
+1371,2026-04-24,Mona,Mansoura,Mouse,3,250
+1093,2026-04-15,Nour,Giza,Mouse,3,250
+1094,2026-02-19,Youssef,Alexandria,Headset,4,900
+1095,2026-02-14,Dina,Giza,Headset,4,900
+1096,2026-01-01,Omar,Cairo,Mouse,4,250
+1097,2026-06-05,Tarek,Cairo,USB Hub,4,350
+1098,2026-02-24,Hany,Giza,Mouse,2,250
+1099,2026-03-14,Hany,Alexandria,Headset,5,900
+1100,2026-03-02,Tarek,Cairo,Mouse,-3,250
+1101,2026-01-12,Sara,Tanta,Keyboard,5,450
+1102,2026-01-19,Salma,Giza,USB Hub,5,350
+1103,2026-06-28,Youssef,Giza,Keyboard,2,450
+1104,2026-06-26,Ahmed,Mansoura,Keyboard,,450
+1105,2026-02-30,Karim,Mansoura,USB Hub,5,350
+1106,2026-05-23,Sara,Mansoura,Mouse,,250
+1107,2026-04-29,Tarek,Giza,Mouse,5,250
+1108,2026-04-24,Dina,Mansoura,Headset,5,900
+1109,2026-05-21,Salma,Mansoura,Mouse,4,250
+1110,2026-03-05,Tarek,Cairo,Mouse,5,250
+1111,2026-03-03,Omar,Giza,Mouse,3,250
+1112,2026-03-27,Nour,Mansoura,Keyboard,1,450
+1113,2026-03-01,Youssef,Alexandria,Keyboard,2,450
+1114,2026-04-15,Nour,Giza,Keyboard,4,450
+1415,2026-05-30,Omar,Alexandria,Monitor,1,4800
+1115,2026-04-18,Youssef,Mansoura,Keyboard,5,450
+1116,2026-01-06,Dina,Cairo,Webcam,1,1200
+1117,2026-03-18,Youssef,Mansoura,Webcam,4,1200
+1118,2026-05-20,Dina,Mansoura,Mouse,4,250
+1119,2026-04-22,Salma,Cairo,Keyboard,3,450
+1120,2026-04-14,Laila,Cairo,Headset,4,900
+1121,2026-06-09,Hany,Cairo  ,Webcam,4,1200
+1122,2026-06-19,Ahmed,,Headset,4,900
+1123,2026-04-29,Karim,Cairo,Keyboard,4,450
+1124,2026-04-27,Nour,Cairo,Mouse,4,250
+1363,2026-06-23,Salma,cairo ,USB Hub,1,350
+1125,2026-04-18,Omar,Mansoura,Mouse,4,250
+1126,2026-05-19,Ahmed,Tanta,Keyboard,3,450
+1127,2026-01-18,Tarek,Cairo,Keyboard,1,450
+1128,2026-02-21,Ahmed,Alexandria,Webcam,2,1200
+1129,2026-06-21,Mona,Giza,Keyboard,2,450
+1141,2026-03-04,Mona,Cairo,Mouse,4,250
+1130,2026-03-07,Nour,Cairo,Mouse,5,250
+1131,2026-01-30,Karim,Tanta,Monitor,1,4800
+1132,2026-03-21,Dina,Alexandria,Headset,4,900
+1133,2026-02-20,Mona,Giza,Mouse,2,250
+1134,2026-03-19,Tarek,Giza,Keyboard,,450
+1135,2026-05-25,Ahmed,Cairo,USB Hub,4,350
+1136,2026-01-18,Hany,alexandria ,Headset,1,900
+1137,2026-05-06,Mona,Giza,USB Hub,3,350
+1138,2026-04-28,Laila,Cairo,Headset,2,900
+1139,2026-06-16,Omar,Giza,USB Hub,5,350
+1140,2026-04-30,Youssef,Mansoura,USB Hub,5,350
+1141,2026-03-04,Mona,Cairo,Mouse,4,250
+1473,2026-02-18,Laila,Alexandria,Keyboard,1,450
+1142,2026-04-29,Dina,Giza,Keyboard,4,450
+1143,2026-05-07,Nour,Cairo,Mouse,2,250
+1144,2026-03-08,Nour,Cairo,Mouse,5,250
+1145,2026-03-12,Hany,Cairo,USB Hub,2,350
+1146,2026-04-15,Salma,giza,Keyboard,2,450
+1147,2026-06-15,Laila,Giza,Headset,1,900
+1148,2026-02-26,Youssef,Alexandria,Keyboard,3,450
+1149,2026-04-05,Salma,Giza,Headset,3,900
+1150,2026-05-21,Nour,Cairo,Mouse,4,250
+1151,2026-03-06,Sara,Cairo,Mouse,2,250
+1152,2026-05-18,Laila,Cairo,Mouse,2,250
+1153,2026-03-12,Laila,Giza,USB Hub,5,350
+1154,2026-01-26,Sara,Cairo,Headset,3,900
+1155,2026-01-04,Laila,Giza,Keyboard,3,450
+1156,2026-01-14,Hany,Cairo  ,Keyboard,2,450
+1157,2026-05-06,Mona,Mansoura,Headset,5,900
+1158,2026-05-03,Salma,Cairo,Mouse,1,250
+1159,2026-05-03,Mona,Mansoura,Mouse,4,250
+1160,2026-05-28,Tarek,ALEXANDRIA,Mouse,2,250
+1161,2026-05-25,Omar,Cairo,Keyboard,2,450
+1162,2026-04-17,Dina,Giza,Keyboard,5,450
+1163,2026-05-14,Youssef,Giza,Keyboard,4,450
+1164,2026-05-31,Youssef,Cairo,Mouse,5,250
+1165,2026-01-26,Sara,Alexandria,Keyboard,3,450
+1166,2026-02-10,Sara,Cairo,Headset,1,900
+1167,2026-04-15,Salma,Alexandria,Keyboard,4,450
+1168,2026-03-01,Omar,Alexandria,Mouse,4,250
+1169,2026-03-01,Omar,Alexandria,Keyboard,5,450
+1170,2026-02-20,Youssef,Cairo,Headset,2,900
+1171,2026-03-10,Karim,,Headset,2,900
+1172,2026-06-02,Laila,Mansoura,USB Hub,3,350
+1173,2026-04-30,Laila,Cairo,Mouse,4,250
+1174,2026-05-09,Hany,giza ,Webcam,1,1200
+1175,2026-04-21,Laila,Cairo,Headset,3,900
+1176,2026-02-28,Tarek,Mansoura,Keyboard,,450
+1177,2026-01-06,Tarek,Mansoura,Headset,5,900
+1178,2026-02-14,Salma,Giza,Keyboard,4,450
+1179,2026-02-16,Dina,  Giza,Webcam,4,1200
+1180,2026-05-01,Nour,Giza  ,Monitor,3,4800
+1181,2026-02-11,Nour,Giza,Headset,4,900
+1182,2026-04-13,Hany,Cairo,Mouse,1,250
+1183,2026-03-24,Mona,Tanta,Mouse,4,250
+1184,2026-01-01,Tarek,MANSOURA,Webcam,4,1200
+1185,2026-02-18,Hany,Cairo,Mouse,4,250
+1186,2026-01-14,Sara,CAIRO,Headset,2,900
+1187,2026-04-23,Laila,Giza,Webcam,1,1200
+1188,2026-06-05,Sara,Alexandria,Monitor,3,4800
+1189,2026-05-22,Youssef,Cairo,Headset,1,900
+1190,2026-01-31,Tarek,Mansoura,Mouse,4,250
+1191,2026-03-16,Hany,Alexandria,Webcam,4,1200
+1192,not available,Sara,Giza,USB Hub,2,350
+1193,2026-06-03,Hany,Alexandria,Mouse,2,250
+1194,2026-03-12,Youssef,Cairo,Webcam,5,1200
+1195,2026-01-01,Omar,Alexandria,Mouse,5,250
+1196,2026-06-18,Salma,Mansoura,Headset,4,900
+1197,2026-03-30,Nour,Giza,Mouse,5,250
+1198,2026-03-24,Sara,Tanta,Mouse,2,250
+1199,2026-03-01,Youssef,Cairo,Headset,4,900
+1200,2026-04-08,Youssef,Tanta,USB Hub,2,350
+1201,2026-01-10,Karim,Giza,Mouse,5,250
+1202,2026-01-26,Salma,Cairo,Mouse,4,250
+1203,2026-02-06,Youssef,Mansoura,Keyboard,2,450
+1204,2026-03-09,Nour,Alexandria,Keyboard,4,450
+1205,2026-03-26,Tarek,Mansoura,Headset,4,900
+1206,2026-06-10,Laila,Mansoura,Monitor,4,4800
+1207,2026-01-10,Dina,Cairo,Webcam,3,1200
+1208,2026-01-24,Youssef,Tanta,Monitor,1,4800
+1209,2026-06-27,Omar,Mansoura,Mouse,1,250
+1210,2026-01-15,Omar,  Cairo,Mouse,4,250
+1211,2026-05-16,Youssef,Giza,Keyboard,2,450
+1212,2026-01-21,Dina,Mansoura,Keyboard,5,450
+1213,2026-05-08,Dina,Cairo,Headset,4,900
+1214,2026-04-28,Omar,Alexandria,Headset,4,900
+1215,2026-06-23,Hany,Cairo,Webcam,4,1200
+1216,2026-05-31,Omar,Alexandria,Webcam,4,1200
+1217,2026-04-27,Omar,Cairo,Headset,0,900
+1218,2026-01-28,Sara,Cairo,Webcam,-1,1200
+1219,2026-06-29,Omar,Cairo,Headset,4,900
+1220,2026-05-25,Tarek,,Mouse,1,250
+1221,2026-05-08,Omar,Alexandria,Webcam,2,1200
+1222,2026-04-01,Sara,Alexandria,Headset,5,900
+1223,2026-06-18,Tarek,Mansoura,Mouse,1,250
+1224,2026-06-15,Ahmed,Cairo,Webcam,4,1200
+1225,2026-04-04,Laila,,Keyboard,3,450
+1226,2026-04-17,Karim,Cairo,Mouse,5,250
+1227,2026-04-04,Hany,Giza,Webcam,3,1200
+1228,2026-03-07,Salma,Tanta,USB Hub,3,350
+1229,2026-03-28,Mona,giza ,USB Hub,1,350
+1230,2026-02-27,Tarek,Alexandria,Keyboard,4,450
+1107,2026-04-29,Tarek,giza ,Mouse,5,250
+1231,2026-05-23,Nour,Cairo,Monitor,4,4800
+1232,2026-05-18,Mona,Giza,Keyboard,3,450
+1233,2026-06-13,Nour,Cairo,Headset,2,900
+1234,2026-06-08,Hany,Cairo,Mouse,5,250
+1235,2026-01-17,Tarek,mansoura ,Keyboard,3,450
+1236,2026-01-30,Karim,Cairo,Headset,1,900
+1237,2026-05-07,Mona,Cairo,Mouse,5,250
+1238,2026-04-27,Nour,Alexandria,Keyboard,5,450
+1239,2026-02-09,Youssef,Alexandria,Mouse,4,250
+1240,2026-03-13,Ahmed,Alexandria,Headset,2,900
+1241,2026-03-02,Nour,Cairo  ,Mouse,3,250
+1242,2026-06-15,Nour,Cairo,Mouse,3,250
+1243,2026-02-01,Salma,Cairo,Keyboard,2,450
+1244,2026-06-02,Ahmed,Cairo,Headset,3,900
+1245,2026-02-02,Dina,Cairo,Keyboard,5,450
+1246,2026-02-25,Sara,Cairo,Keyboard,2,450
+1247,2026-06-02,Ahmed,Cairo,USB Hub,2,350
+1248,2026-05-19,Omar,Alexandria,Monitor,1,4800
+1249,2026-01-07,Karim,Cairo,Headset,2,900
+1250,2026-01-05,Karim,Cairo,Headset,2,900
+1251,2026-05-15,Mona,Alexandria,USB Hub,4,350
+1252,2026-04-03,Hany,Giza,Mouse,4,250
+1253,2026-06-07,Ahmed,Alexandria,Mouse,5,250
+1254,2026-06-14,Ahmed,Cairo,Mouse,4,250
+1255,2026-04-20,Tarek,Cairo,USB Hub,4,350
+1256,2026-01-21,Nour,Giza,Keyboard,1,450
+1257,2026-06-09,Tarek,Giza,Keyboard,3,450
+1258,2026-06-02,Hany,Cairo,Mouse,5,250
+1259,2026-01-26,Laila,Cairo,Headset,5,900
+1260,2026-02-25,Youssef,Giza,USB Hub,2,350
+1261,2026-04-27,Youssef,Giza,Mouse,1,250
+1262,2026-03-22,Tarek,Cairo,Mouse,2,250
+1263,2026-05-02,Mona,Cairo,Headset,1,900
+1264,2026-13-05,Laila,Alexandria,Keyboard,2,450
+1265,2026-05-31,Hany,Giza,Headset,1,900
+1266,2026-06-20,Youssef,Mansoura,Mouse,1,250
+1267,2026-06-03,Omar,Cairo,Monitor,5,4800
+1268,2026-02-09,Tarek,Giza,Mouse,1,250
+1269,2026-05-23,Nour,Cairo,Mouse,3,250
+1270,2026-04-20,Hany,Tanta,Headset,5,900
+1271,2026-06-14,Hany,Cairo,Headset,3,900
+1272,2026-03-11,Laila,Alexandria,Keyboard,3,450
+1273,2026-02-16,Karim,Giza,Mouse,4,250
+1274,2026-06-12,Ahmed,Cairo,Keyboard,5,450
+1275,2026-04-18,Salma,Cairo,Keyboard,3,450
+1276,2026-03-25,Dina,Giza,Mouse,1,250
+1277,2026-06-08,Ahmed,Alexandria,Keyboard,3,450
+1278,2026-04-19,Salma,Giza,Mouse,4,250
+1279,2026-05-12,Mona,Cairo,Mouse,1,250
+1280,2026-06-23,Dina,Giza,Mouse,3,250
+1281,2026-04-12,Dina,,Keyboard,2,450
+1282,2026-02-24,Karim,Alexandria,Mouse,3,250
+1283,2026-01-02,Salma,Alexandria,Mouse,2,250
+1284,2026-05-17,Laila,Cairo,Keyboard,5,450
+1285,2026-04-01,Mona,Cairo,USB Hub,1,350
+1286,2026-04-28,Mona,Mansoura,Mouse,5,250
+1287,2026-04-14,Laila,Alexandria,Mouse,3,250
+1288,2026-01-06,Nour,Cairo  ,Keyboard,5,450
+1289,2026-06-26,Nour,Cairo,Mouse,1,250
+1290,2026-05-31,Youssef,Giza,Keyboard,4,450
+1291,2026-03-28,Sara,Cairo,Webcam,2,1200
+1292,2026-06-12,Mona,Giza,Keyboard,2,450
+1293,2026-03-31,Nour,Alexandria,Webcam,2,1200
+1294,2026-02-07,Omar,Cairo,Keyboard,5,450
+1295,2026-06-17,Mona,Cairo,Keyboard,4,450
+1296,2026-05-25,Dina,Giza,Mouse,5,250
+1297,2026-06-09,Nour,Mansoura,Headset,3,900
+1298,2026-01-18,Salma,Giza,Keyboard,3,450
+1299,2026-06-01,Ahmed,Cairo  ,USB Hub,1,350
+1300,2026-04-26,Ahmed,Cairo,Mouse,3,250
+1301,2026-01-24,Dina,Giza,Keyboard,4,450
+1302,2026-05-22,Laila,Mansoura,Mouse,4,250
+1303,2026-05-27,Tarek,Cairo,Webcam,5,1200
+1304,2026-02-08,Ahmed,Giza,Mouse,3,250
+1305,2026-01-22,Hany,Alexandria,Monitor,1,4800
+1306,2026-04-23,Salma,Giza,Keyboard,5,450
+1307,2026-04-06,Omar,Cairo,Keyboard,3,450
+1308,2026-01-14,Tarek,Alexandria,Headset,1,900
+1309,2026-05-23,Tarek,Cairo,Mouse,3,250
+1310,2026-06-18,Dina,Mansoura,USB Hub,3,350
+1311,2026-06-19,Karim,Mansoura,Keyboard,3,450
+1312,2026-06-28,Tarek,,Monitor,5,4800
+1313,2026-01-22,Omar,Giza,USB Hub,3,350
+1314,2026-06-21,Laila,,USB Hub,5,350
+1315,2026-06-21,Youssef,Giza,Keyboard,1,450
+1316,2026-02-16,Sara,Cairo,Mouse,4,250
+1317,2026-02-05,Karim,Cairo,Keyboard,1,450
+1318,2026-05-19,Laila,Mansoura,Mouse,1,250
+1319,2026-06-08,Karim,Giza,Headset,2,900
+1320,2026-06-27,Dina,,Keyboard,2,450
+1321,2026-01-12,Youssef,,USB Hub,2,350
+1322,2026-06-06,Omar,Alexandria,Monitor,4,4800
+1323,2026-03-03,Omar,Tanta,Keyboard,4,450
+1324,2026-02-19,Nour,Alexandria,Webcam,5,1200
+1325,2026-04-29,Omar,Alexandria,Monitor,-2,4800
+1326,2026-02-11,Sara,Mansoura,Mouse,2,250
+1327,2026-01-14,Tarek,Giza,Webcam,3,1200
+1328,2026-01-27,Laila,Mansoura,Headset,1,900
+1329,2026-02-11,Omar,Giza,Mouse,5,250
+1330,2026-04-22,Mona,Tanta,Keyboard,2,450
+1331,2026-03-31,Ahmed,Giza,USB Hub,4,350
+1332,2026-03-02,Youssef,Tanta,Mouse,3,250
+1333,2026-03-23,Mona,Mansoura,Keyboard,3,450
+1334,2026-02-05,Ahmed,Cairo,USB Hub,4,350
+1335,2026-02-05,Laila,Giza,Headset,5,900
+1336,2026-01-21,Ahmed,Cairo,Keyboard,2,450
+1337,2026-06-05,Hany,Giza,Mouse,3,250
+1338,2026-02-01,Ahmed,Cairo,Keyboard,5,450
+1339,2026-01-29,Salma,Giza,Mouse,1,250
+1340,2026-05-28,Sara,Alexandria,Headset,3,900
+1341,2026-06-07,Nour,Cairo,Mouse,4,250
+1342,2026-06-21,Mona,Giza,Keyboard,3,450
+1343,2026-05-15,Hany,Giza,Keyboard,5,450
+1344,2026-04-10,Salma,Cairo,Headset,4,900
+1345,2026-03-06,Laila,Cairo,Monitor,1,4800
+1346,2026-06-18,Tarek,Cairo,Mouse,5,250
+1347,2026-03-27,Karim,,USB Hub,5,350
+1348,2026-06-14,Karim,Mansoura,Mouse,4,250
+1349,2026-05-03,Tarek,Cairo,Monitor,2,4800
+1350,2026-04-28,Ahmed,Cairo,Keyboard,1,450
+1351,2026-01-11,Nour,Tanta,USB Hub,5,350
+1352,2026-05-20,Salma,Cairo,Mouse,-2,250
+1353,2026-01-13,Tarek,Cairo,Mouse,,250
+1354,2026-04-22,Youssef,Alexandria,USB Hub,4,350
+1355,2026-02-17,Salma,Alexandria,Mouse,3,250
+1356,2026-05-13,Omar,Mansoura,Webcam,4,1200
+1357,2026-06-04,Karim,Giza,Keyboard,3,450
+1358,2026-03-25,Tarek,Cairo,Keyboard,4,450
+1359,2026-04-20,Karim,Alexandria,Headset,3,900
+1360,2026-04-01,Dina,Tanta,Mouse,3,250
+1361,2026-00-12,Mona,Alexandria,Headset,4,900
+1362,2026-06-23,Karim,Tanta,Mouse,2,250
+1195,2026-01-01,Omar,Alexandria,Mouse,5,250
+1363,2026-06-23,Salma,Cairo,USB Hub,1,350
+1364,2026-06-15,Nour,Cairo,Keyboard,5,450
+1365,2026-02-09,Tarek,Giza,Keyboard,3,450
+1366,2026-01-20,Dina,Cairo,Mouse,3,250
+1367,2026-06-16,Omar,Cairo,Mouse,1,250
+1368,2026-02-17,Salma,Giza,Keyboard,,450
+1369,2026-03-08,Laila,Giza,Keyboard,5,450
+1370,2026-05-06,Sara,Cairo,Mouse,1,250
+1371,2026-04-24,Mona,Mansoura,Mouse,3,250
+1372,2026-01-17,Hany,Giza,Headset,3,900
+1373,2026-06-29,Tarek,Cairo,Webcam,3,1200
+1374,2026-02-01,Sara,Alexandria,Mouse,2,250
+1068,2026-02-09,Omar,Cairo,USB Hub,2,350
+1375,2026-01-07,Nour,Giza,USB Hub,3,350
+1376,2026-05-22,Karim,Giza,Mouse,1,250
+1377,2026-04-12,Laila,Alexandria,Keyboard,5,450
+1378,2026-04-15,Dina,cairo ,Mouse,3,250
+1379,2026-04-26,Salma,Alexandria,Headset,3,900
+1380,2026-05-22,Tarek,Giza  ,Keyboard,2,450
+1381,2026-01-15,Mona,Giza,Mouse,3,250
+1382,2026-03-24,Laila,Cairo,Keyboard,5,450
+1383,2026-01-21,Omar,Cairo,Webcam,5,1200
+1384,2026-06-10,Omar,Giza,Mouse,1,250
+1385,2026-02-13,Dina,Tanta,Mouse,2,250
+1386,2026-06-09,Laila,Mansoura,Keyboard,3,450
+1387,2026-05-25,Ahmed,Mansoura,USB Hub,1,350
+1388,2026-06-14,Dina,Cairo,Keyboard,2,450
+1389,2026-04-17,Dina,Alexandria,USB Hub,4,350
+1390,2026-05-20,Omar,,Webcam,3,1200
+1391,2026-06-25,Youssef,Cairo,Mouse,1,250
+1392,2026-02-10,Salma,Giza,Headset,4,900
+1164,2026-05-31,Youssef,Cairo,Mouse,5,250
+1393,2026-06-05,Karim,Cairo,Keyboard,3,450
+1394,2026-03-30,Youssef,Cairo,USB Hub,0,350
+1395,2026-01-28,Nour,Cairo,Mouse,1,250
+1396,2026-03-05,Karim,Cairo,Mouse,3,250
+1397,2026-06-07,Youssef,Cairo,Webcam,2,1200
+1398,2026-05-28,Laila,Cairo,USB Hub,2,350
+1399,2026-05-12,Salma,Giza,Mouse,3,250
+1400,2026-01-24,Youssef,Giza,Mouse,2,250
+1401,2026-04-01,Ahmed,Cairo,Keyboard,4,450
+1402,2026-06-17,Tarek,Giza,Headset,5,900
+1403,2026-01-28,Youssef,Cairo,Keyboard,3,450
+1404,2026-04-14,Nour,Cairo,USB Hub,1,350
+1405,2026-02-19,Nour,Giza,Headset,1,900
+1406,2026-04-26,Hany,Cairo,Mouse,5,250
+1407,2026-01-31,Karim,Tanta,Headset,,900
+1408,2026-03-28,Hany,Tanta,Mouse,2,250
+1409,2026-05-11,Youssef,Giza,Keyboard,1,450
+1410,2026-03-27,Salma,Giza,Keyboard,2,450
+1411,2026-05-12,Karim,Cairo,Headset,5,900
+1412,2026-04-11,Dina,Alexandria,Mouse,3,250
+1413,2026-05-10,Hany,Giza,Headset,5,900
+1414,2026-01-05,Nour,Cairo,Mouse,1,250
+1415,2026-05-30,Omar,Alexandria,Monitor,1,4800
+1466,2026-04-15,Karim,Alexandria,Keyboard,4,450
+1416,2026-03-09,Tarek,Alexandria,Headset,5,900
+1417,2026-01-14,Dina,Giza,Headset,5,900
+1418,2026-06-08,Youssef,cairo ,Headset,2,900
+1419,2026-06-29,Mona,Cairo,Keyboard,4,450
+1420,2026-02-08,Youssef,Alexandria,Mouse,4,250
+1421,2026-06-06,Salma,Mansoura,Mouse,1,250
+1422,2026-05-13,Sara,Giza,USB Hub,4,350
+1423,2026-03-22,Karim,Giza,Mouse,5,250
+1424,2026-04-01,Tarek,Alexandria,Mouse,3,250
+1425,2026-02-19,Sara,Cairo,Headset,3,900
+1426,2026-03-18,Omar,Alexandria,Keyboard,4,450
+1427,2026-03-31,Hany,Tanta,Mouse,3,250
+1428,2026-05-27,Tarek,Giza,Mouse,4,250
+1429,2026-02-07,Omar,Cairo,USB Hub,1,350
+1430,2026-04-24,Tarek,Cairo,Mouse,4,250
+1430,2026-04-24,Tarek,cairo ,Mouse,4,250
+1431,2026-05-18,Omar,Tanta,Keyboard,3,450
+1432,2026-06-07,Laila,Giza,Keyboard,2,450
+1433,2026-05-16,Sara,,Keyboard,1,450
+1434,2026-03-26,Laila,Giza,Keyboard,2,450
+1435,2026-05-21,Karim,Giza,Keyboard,4,450
+1436,2026-02-21,Omar,  Cairo,Mouse,1,250
+1437,2026-01-23,Tarek,Giza,Webcam,5,1200
+1438,2026-01-10,Karim,Giza,USB Hub,2,350
+1439,2026-01-10,Youssef,,Webcam,2,1200
+1440,2026-03-16,Ahmed,Cairo  ,Webcam,5,1200
+1441,2026-03-27,Omar,Giza,Headset,5,900
+1442,2026-02-04,Hany,Giza,Mouse,2,250
+1443,2026-03-26,Karim,Alexandria,USB Hub,3,350
+1444,2026-01-04,Laila,Cairo,USB Hub,,350
+1445,2026-02-19,Karim,Giza,Headset,4,900
+1446,2026-05-12,Nour,Cairo,USB Hub,1,350
+1447,2026-02-05,Salma,Cairo,Keyboard,2,450
+1448,2026-04-09,Sara,Giza,Keyboard,3,450
+1449,2026-03-19,Dina,Alexandria,Monitor,1,4800
+1450,2026-04-03,Laila,Cairo,Mouse,1,250
+1451,2026-02-10,Youssef,Alexandria,Mouse,3,250
+1452,2026-06-13,Omar,Cairo,Headset,2,900
+1047,2026-02-05,Youssef,Cairo,Mouse,4,250
+1453,2026-02-04,Salma,Cairo,Keyboard,5,450
+1454,2026-06-29,Hany,Mansoura,Mouse,5,250
+1455,2026-02-25,Sara,Alexandria,USB Hub,5,350
+1456,2026-01-21,Hany,Giza,Webcam,3,1200
+1457,2026-05-25,Mona,Cairo,Keyboard,5,450
+1458,2026-02-21,Dina,giza,Webcam,2,1200
+1459,2026-05-14,Salma,Cairo,Mouse,2,250
+1098,2026-02-24,Hany,Giza,Mouse,2,250
+1460,2026-05-06,Mona,mansoura ,USB Hub,4,350
+1461,2026-04-27,Karim,Giza,USB Hub,4,350
+1462,2026-05-24,Salma,Alexandria,Headset,3,900
+1463,2026-04-12,Omar,Mansoura,USB Hub,2,350
+1464,2026-01-12,Youssef,Cairo,Headset,1,900
+1465,2026-01-16,Mona,Tanta,Mouse,4,250
+1094,2026-02-19,Youssef,Alexandria,Headset,4,900
+1466,2026-04-15,Karim,Alexandria,Keyboard,4,450
+1467,2026-04-08,Salma,Mansoura,Mouse,,250
+1468,2026-06-24,Tarek,mansoura,Mouse,2,250
+1469,2026-03-31,Mona,Cairo,Headset,5,900
+1470,2026-02-02,Laila,Tanta,Mouse,1,250
+1471,2026-03-18,Salma,,USB Hub,5,350
+1472,2026-04-08,Sara,Cairo,Mouse,3,250
+1473,2026-02-18,Laila,Alexandria,Keyboard,1,450
+1474,2026-04-18,Dina,alexandria ,USB Hub,1,350
+1475,31/31/2026,Mona,Giza,Keyboard,4,450
+1476,2026-06-30,Ahmed,CAIRO,Headset,1,900
+1477,2026-03-01,Hany,Cairo,Mouse,1,250
+1478,2026-03-16,Sara,Mansoura,Keyboard,5,450
+1479,2026-06-03,Tarek,Mansoura,Mouse,2,250
+1480,2026-02-06,Tarek,Giza,Mouse,4,250
+1481,2026-01-16,Hany,Tanta,Mouse,2,250
+1482,2026-04-20,Hany,Giza,Headset,3,900
+1483,2026-06-21,Youssef,Alexandria,Webcam,3,1200
+1484,2026-04-15,Karim,Cairo,Headset,2,900
+1485,2026-05-02,Sara,Mansoura,USB Hub,3,350
+1486,2026-02-06,Salma,Mansoura,Webcam,5,1200
+1487,2026-04-17,Hany,Giza,Mouse,4,250
+1488,2026-02-22,Nour,Alexandria,Keyboard,4,450
+1489,2026-01-24,Hany,Alexandria,USB Hub,0,350
+1490,2026-04-07,Tarek,Giza,Keyboard,1,450
+1491,2026-02-18,Dina,Alexandria,Webcam,5,1200
+1492,2026-02-23,Nour,Cairo,Keyboard,1,450
+1324,2026-02-19,Nour,Alexandria,Webcam,5,1200
+1493,2026-02-18,Laila,Cairo,Keyboard,4,450
+1494,2026-06-28,Dina,Alexandria,Webcam,4,1200
+1495,2026-05-22,Nour,Alexandria,Webcam,4,1200
+1050,2026-03-02,Karim,Giza,Webcam,4,1200
+1496,2026-06-16,Nour,Cairo,Mouse,3,250
+1497,2026-05-08,Salma,Cairo,Mouse,4,250
+1498,2026-03-23,Sara,Cairo,USB Hub,4,350
+1499,2026-02-26,Laila,Cairo,Keyboard,3,450
+1500,2026-05-30,Dina,Alexandria,Headset,3,900

@@ -1,0 +1,60 @@
+# من Python ETL إلى Automated Data Pipeline
+
+كود سلسلة **«من Python ETL إلى Automated Data Pipeline»** على قناة **AGData** ([@AGDataTech](https://www.youtube.com/@AGDataTech)).
+
+بنحوّل سكريبت Python ETL بسيط لـ Pipeline أوتوماتيك، خطوة خطوة وبالمصري: Git و GitHub، وبعدين GitHub Actions، وبعدين Docker و CI/CD.
+
+## المشروع: sales-etl
+
+ملف مبيعات خام بيعدّي على **Extract** ثم **Transform** ثم **Load**، ويطلع ملف نضيف.
+
+```
+sales-etl/
+├── data/
+│   └── sales_raw.csv     الملف الخام (523 صف، داتا وهمية للتعليم)
+├── etl.py                السكريبت: extract و transform و load
+├── explore.py            أسئلة الحلقة 1 للداتا
+├── make_data.py          بيولّد sales_raw.csv من جديد (نفس الملف بالظبط)
+├── requirements.txt
+└── episodes/             ملاحظات وتمرين كل حلقة
+```
+
+> الداتا وهمية بالكامل. الأسماء والطلبات متولّدة بـ `make_data.py`، والمشاكل اللي فيها (تكرار، ومدن مكتوبة بأشكال مختلفة، وكميات فاضية وبالسالب، وأسعار فيها فاصلة، وتواريخ مستحيلة) مزروعة قاصدين عشان نتعلم عليها.
+
+## تشغيل المشروع
+
+```bash
+python -m venv .venv
+# Windows
+.venv\Scripts\activate
+# macOS / Linux
+source .venv/bin/activate
+
+pip install -r requirements.txt
+python etl.py
+```
+
+النتيجة المتوقعة:
+
+```
+Rows in : 523
+Rows out: 503
+```
+
+والملف النضيف بيتكتب في `output/sales_clean.csv`.
+
+> شغّل الأوامر وإنت واقف جوه مجلد المشروع. المسار `data/sales_raw.csv` نسبي، ولو شغّلت من مجلد تاني هيطلعلك `FileNotFoundError` (ده فخ الحلقة 2).
+
+## الحلقات
+
+| # | الحلقة | الملاحظات |
+|---|---|---|
+| 1 | مشروعنا: من CSV إلى ETL Pipeline، هنبني إيه بالظبط؟ | [episodes/E01.md](episodes/E01.md) |
+| 2 | تجهيز مشروع Python ETL: نبدأ منين؟ | [episodes/E02.md](episodes/E02.md) |
+| 3 | يعني إيه Version Control؟ وليه Data Engineer محتاج Git؟ | [episodes/E03.md](episodes/E03.md) |
+
+الحلقات الجاية هتتضاف هنا أول بأول.
+
+## الإصدارات اللي اتجرّب عليها الكود
+
+Python 3.12، و pandas 3.1.2 (ومعاها numpy 2.5.5).
