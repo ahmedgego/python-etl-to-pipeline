@@ -17,9 +17,15 @@ def clean_city(df):
     return df
 
 
+def clean_quantity(df):
+    # empty, zero and negative quantities are not valid orders
+    return df[df["quantity"] > 0]
+
+
 def transform(df):
     df = df.drop_duplicates()
     df = clean_city(df)
+    df = clean_quantity(df)
     return df
 
 

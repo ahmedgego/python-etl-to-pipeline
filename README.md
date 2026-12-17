@@ -38,7 +38,7 @@ python etl.py
 
 ```
 Rows in : 523
-Rows out: 503
+Rows out: 483
 ```
 
 والملف النضيف بيتكتب في `output/sales_clean.csv`.
@@ -55,6 +55,13 @@ Rows out: 503
 | 4 | تثبيت Git وأول Repository: الملف رايح فين؟ | [episodes/E04.md](episodes/E04.md) |
 | 5 | أول Commit لمشروع ETL: إيه اللي يدخل، وإيه اللي يفضل بره؟ | [episodes/E05.md](episodes/E05.md) |
 | 6 | متابعة التغييرات والرجوع للتاريخ: diff و log و revert و reset | [episodes/E06.md](episodes/E06.md) |
+| 7 | Git Branches و Merge: تجرّب من غير خوف، وتدمج بأنهي طريقة؟ | [episodes/E07.md](episodes/E07.md) |
+
+عاوز الكود زي ما كان في حلقة معينة؟ كل حلقة ليها tag من `ep03` لحد `ep07`:
+
+```bash
+git switch --detach ep05
+```
 
 الحلقات الجاية هتتضاف هنا أول بأول.
 
