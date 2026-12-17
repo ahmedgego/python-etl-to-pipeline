@@ -57,11 +57,7 @@ Rows out: 483
 | 6 | متابعة التغييرات والرجوع للتاريخ: diff و log و revert و reset | [episodes/E06.md](episodes/E06.md) |
 | 7 | Git Branches و Merge: تجرّب من غير خوف، وتدمج بأنهي طريقة؟ | [episodes/E07.md](episodes/E07.md) |
 
-عاوز الكود زي ما كان في حلقة معينة؟ كل حلقة ليها tag من `ep03` لحد `ep07`:
-
-```bash
-git switch --detach ep05
-```
+عاوز الكود زي ما كان في حلقة معينة؟ كل حلقة ليها Commit لوحدها، شوفها في `git log --oneline`.
 
 الحلقات الجاية هتتضاف هنا أول بأول.
 
