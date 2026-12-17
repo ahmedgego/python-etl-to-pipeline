@@ -1,6 +1,6 @@
-# من Python ETL إلى Automated Data Pipeline
+# مشروع ETL واحد: من Python لحد Docker و CI/CD
 
-كود سلسلة **«من Python ETL إلى Automated Data Pipeline»** على قناة **AGData** ([@AGDataTech](https://www.youtube.com/@AGDataTech)).
+كود سلسلة **«مشروع ETL واحد: من Python لحد Docker و CI/CD»** على قناة **AGData** ([@AGDataTech](https://www.youtube.com/@AGDataTech)).
 
 بنحوّل سكريبت Python ETL بسيط لـ Pipeline أوتوماتيك، خطوة خطوة وبالمصري: Git و GitHub، وبعدين GitHub Actions، وبعدين Docker و CI/CD.
 
@@ -52,6 +52,7 @@ Rows out: 503
 | 1 | مشروعنا: من CSV إلى ETL Pipeline، هنبني إيه بالظبط؟ | [episodes/E01.md](episodes/E01.md) |
 | 2 | تجهيز مشروع Python ETL: نبدأ منين؟ | [episodes/E02.md](episodes/E02.md) |
 | 3 | يعني إيه Version Control؟ وليه Data Engineer محتاج Git؟ | [episodes/E03.md](episodes/E03.md) |
+| 4 | تثبيت Git وأول Repository: الملف رايح فين؟ | [episodes/E04.md](episodes/E04.md) |
 
 الحلقات الجاية هتتضاف هنا أول بأول.
 
