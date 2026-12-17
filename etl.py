@@ -1,3 +1,4 @@
+# Sales ETL: raw CSV in, clean CSV out
 from pathlib import Path
 
 import pandas as pd

@@ -53,6 +53,7 @@ Rows out: 503
 | 2 | تجهيز مشروع Python ETL: نبدأ منين؟ | [episodes/E02.md](episodes/E02.md) |
 | 3 | يعني إيه Version Control؟ وليه Data Engineer محتاج Git؟ | [episodes/E03.md](episodes/E03.md) |
 | 4 | تثبيت Git وأول Repository: الملف رايح فين؟ | [episodes/E04.md](episodes/E04.md) |
+| 5 | أول Commit لمشروع ETL: إيه اللي يدخل، وإيه اللي يفضل بره؟ | [episodes/E05.md](episodes/E05.md) |
 
 الحلقات الجاية هتتضاف هنا أول بأول.
 
