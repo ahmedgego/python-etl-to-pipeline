@@ -11,8 +11,15 @@ def extract(path):
     return pd.read_csv(path)
 
 
+def clean_city(df):
+    df = df.copy()
+    df["city"] = df["city"].str.strip().str.title().fillna("Unknown")
+    return df
+
+
 def transform(df):
     df = df.drop_duplicates()
+    df = clean_city(df)
     return df
 
 

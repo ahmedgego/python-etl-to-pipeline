@@ -54,6 +54,7 @@ Rows out: 503
 | 3 | يعني إيه Version Control؟ وليه Data Engineer محتاج Git؟ | [episodes/E03.md](episodes/E03.md) |
 | 4 | تثبيت Git وأول Repository: الملف رايح فين؟ | [episodes/E04.md](episodes/E04.md) |
 | 5 | أول Commit لمشروع ETL: إيه اللي يدخل، وإيه اللي يفضل بره؟ | [episodes/E05.md](episodes/E05.md) |
+| 6 | متابعة التغييرات والرجوع للتاريخ: diff و log و revert و reset | [episodes/E06.md](episodes/E06.md) |
 
 الحلقات الجاية هتتضاف هنا أول بأول.
 
